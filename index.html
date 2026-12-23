@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chatbot CSKH cho Doanh nghiệp X</title>
+<meta name="description" content="Bộ báo cáo dự án chatbot chăm sóc khách hàng cho Doanh nghiệp X.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--nen:#eceff1;--giay:#fff;--chu:#1f2a30;--phu:#56656d;--ke:#d5dce0;--nhan:#0b5f66;--nhan-nhat:#e4f0f0;--dau:#f3f6f7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--nen);color:var(--chu);font:16px/1.65 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--nhan)}
+:focus-visible{outline:3px solid var(--nhan);outline-offset:2px;border-radius:3px}
+.bo{display:grid;grid-template-columns:268px minmax(0,1fr);max-width:1180px;margin:0 auto}
+nav{position:sticky;top:0;align-self:start;height:100vh;overflow-y:auto;padding:32px 20px 32px 24px;font-size:14px;line-height:1.45}
+nav .ten{font-weight:600;font-size:15px;margin:0 0 18px}
+nav ul{list-style:none;margin:0;padding:0}
+nav a{display:block;padding:6px 10px;border-radius:6px;color:var(--chu);text-decoration:none}
+nav a:hover{background:#dfe5e8}
+nav a[aria-current]{background:var(--nhan-nhat);color:var(--nhan);font-weight:600}
+nav .cap1>a{font-weight:600}
+nav .cap1{margin-bottom:8px}
+nav .cap1 ul a{font-weight:400;color:var(--phu);padding:4px 10px 4px 20px}
+nav .cap1 ul a[aria-current]{color:var(--nhan);font-weight:600}
+nav .chua{color:var(--phu);font-weight:400}
+main{padding:32px 24px 64px}
+header{max-width:820px;margin:0 auto 24px;padding:8px 4px}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.25;text-wrap:balance}
+h1{font-size:36px;margin:0 0 8px}
+header p{margin:0;color:var(--phu);max-width:62ch}
+.trang{background:var(--giay);max-width:820px;margin:0 auto 24px;padding:56px 64px;border:1px solid var(--ke);border-radius:4px}
+.ma{margin:0 0 4px;color:var(--nhan);font-weight:600;font-size:14px}
+h2{font-size:30px;margin:0 0 6px}
+.tacgia{margin:0 0 24px;color:var(--phu);font-size:14px}
+h3{font-size:21px;margin:36px 0 10px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 14px;padding-left:24px}
+li{margin-bottom:6px}
+.bang{overflow-x:auto;margin:16px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.5}
+th,td{border:1px solid var(--ke);padding:9px 12px;text-align:left;vertical-align:top}
+th{background:var(--dau);font-weight:600}
+.nguon{font-size:14px;color:var(--phu)}
+.cho{margin-top:20px;border:1px dashed #9fb0b8;border-radius:6px;padding:24px;color:var(--phu)}
+.cho strong{color:var(--chu)}
+.cho p:last-child,.cho ul:last-child{margin-bottom:0}
+@media(max-width:860px){
+ .bo{display:block}
+ nav{position:sticky;top:0;z-index:2;height:auto;padding:10px 12px;background:var(--nen);border-bottom:1px solid var(--ke);overflow:visible}
+ nav .ten,nav .cap1 ul,nav .chua{display:none}
+ nav>ul{display:flex;gap:6px}
+ nav .cap1{margin:0;flex:1}
+ nav .cap1>a{text-align:center;padding:10px 4px}
+ nav .dai{display:none}
+ html{scroll-padding-top:76px}
+ main{padding:20px 12px 40px}
+ .trang{padding:28px 18px}
+ h1{font-size:28px}h2{font-size:24px}h3{font-size:19px}
+ .bang table{min-width:520px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+ @page{size:A4;margin:18mm}
+ body{background:#fff;font-size:11pt;line-height:1.5}
+ nav,.trang[data-trong="1"]{display:none}
+ .bo{display:block}main,.trang{padding:0;border:0;max-width:none;margin:0}
+ .trang{break-before:page}
+ h3{break-after:avoid}tr{break-inside:avoid}.bang{overflow:visible}table{font-size:10pt}
+}
+</style>
+</head>
+<body>
+<div class="bo">
+<nav aria-label="Mục lục"><p class="ten">Chatbot CSKH cho Doanh nghiệp X</p><ul id="mucluc"></ul></nav>
+<main>
+<header><h1>Chatbot CSKH cho Doanh nghiệp X</h1><p>Bộ báo cáo dự án, từ khảo sát nhu cầu đến kế hoạch chạy thử tại cửa hàng.</p></header>
+
+<!-- ==================== D1: BẮT ĐẦU ====================
+     Cách điền: thay <h2> bằng tên báo cáo, xóa khối <div class="cho">...</div>,
+     dán nội dung vào đó. Dùng <h3> cho mục, <p>, <ul>, <ol>.
+     Bảng: <div class="bang"><table>...</table></div>
+     Dòng nguồn: <p class="nguon"><em>Nguồn: ...</em></p>
+     Điền xong thì đổi data-trong="1" thành data-trong="0". Mục lục tự cập nhật. -->
+<section class="trang" id="d1" data-ma="D1" data-trong="1">
+  <p class="ma">D1</p>
+  <h2>Discovery &amp; Scoping</h2>
+  <div class="cho"><p><strong>Nội dung đang được cập nhật.</strong></p><p>Dự kiến gồm:</p><ul><li>Bối cảnh</li><li>Mục tiêu</li><li>Success metrics</li><li>Phạm vi</li><li>Bên liên quan</li></ul></div>
+</section>
+<!-- ==================== D1: KẾT THÚC ==================== -->
+
+
+<!-- ==================== D2: BẮT ĐẦU ==================== -->
+<section class="trang" id="d2" data-ma="D2" data-trong="0">
+  <p class="ma">D2</p>
+  <h2>Data Assessment Report</h2>
+  <p class="tacgia">Vũ Thanh Toàn, 24/12/2026</p>
+<p>Báo cáo phân tích 150 ticket của Doanh nghiệp X, từ 20/11 đến 18/12/2026. Cứ 100 ticket thì chatbot có thể trả lời <strong>27</strong> bằng tài liệu hiện có. Nếu chốt tài liệu đổi trả và cập nhật tài liệu bảo hành, con số này dự kiến lên <strong>57</strong>.</p>
+<p><em>Số liệu lấy từ file <a target="_blank" rel="noopener" href="https://docs.google.com/spreadsheets/d/10sc8lMgSD1KnH33g4TKqQQJVaHbTAXR2/edit?usp=sharing&amp;rtpof=true&amp;sd=true">ket_qua_ticket.xlsx</a>, tên sheet ghi ở cuối mỗi mục. Mã TK là mã ticket.</em></p>
+<h3 id="d2-1">1. Top intent: khách cần gì nhiều nhất</h3>
+<p>Intent là nhu cầu của khách trong ticket. Nhóm đọc 43 câu hỏi khác nhau và xếp thành 18 intent. Năm intent dưới đây chiếm 83/150 ticket, tức 55%.</p>
+<div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
+<thead>
+<tr>
+<th scope="col">Intent</th>
+<th scope="col">Số ticket</th>
+<th scope="col">Câu khách hỏi nhiều nhất</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hỏi điều kiện đổi trả</td>
+<td>23 (15%)</td>
+<td>Đổi size áo đã mua, có được không? (9 ticket, ví dụ TK-0016)</td>
+</tr>
+<tr>
+<td>Hỏi chính sách, quy trình bảo hành</td>
+<td>21 (14%)</td>
+<td>Tôi cần gửi sản phẩm đi bảo hành, quy trình thế nào? (5 ticket, ví dụ TK-0020)</td>
+</tr>
+<tr>
+<td>Hỏi chương trình khuyến mãi</td>
+<td>17 (11%)</td>
+<td>Chương trình giảm giá tháng này áp dụng cho sản phẩm nào? (8 ticket, ví dụ TK-0005)</td>
+</tr>
+<tr>
+<td>Yêu cầu đổi trả hàng lỗi, giao sai</td>
+<td>12 (8%)</td>
+<td>Sản phẩm bị lỗi, tôi muốn trả hàng và hoàn tiền (9 ticket, ví dụ TK-0002)</td>
+</tr>
+<tr>
+<td>Tra cứu trạng thái đơn</td>
+<td>10 (7%)</td>
+<td>Theo dõi đơn hàng ở đâu? (6 ticket, ví dụ TK-0006)</td>
+</tr>
+</tbody>
+</table></div>
+<p class="nguon"><em>Nguồn: sheet Intent_Gap và Ticket_sach.</em></p>
+<h3 id="d2-2">2. Volume: ticket đến từ đâu, tốn bao nhiêu công</h3>
+<p>150 ticket là mẫu của khoảng 4.200 ticket mỗi tháng. Trung bình mỗi ngày có 5 ticket trong mẫu, cao nhất là 9 ticket vào 24/11.</p>
+<ul>
+<li><strong>Kênh nhiều nhất:</strong> Chat website 58 ticket (39%), Facebook Messenger 29 (19%), Hotline 20 (13%).</li>
+<li><strong>Chủ đề nhiều nhất:</strong> Đổi trả 35 ticket (23%), Giao hàng 28 (19%), Khuyến mãi và Bảo hành mỗi chủ đề 26 (17%).</li>
+<li><strong>Chủ đề tốn nhiều thời gian nhất:</strong> Giao hàng chiếm 19% số ticket nhưng 26% tổng thời gian, trung bình 51 phút mỗi ticket so với 40 phút chung.</li>
+<li><strong>Chủ đề khách ít hài lòng nhất:</strong> Khiếu nại đạt 1,3/5, mức chung là 3,8/5. Mới có 6 ticket nên cần thêm dữ liệu.</li>
+</ul>
+<p>Chưa đủ bằng chứng để nói kênh hay khu vực nào tốt hơn.</p>
+<p class="nguon"><em>Nguồn: sheet Chi_so_Insight, Do_tin_cay và Ticket_sach.</em></p>
+<h3 id="d2-3">3. Data quality: dữ liệu có đáng tin không</h3>
+<p>Dữ liệu đủ để tìm intent và gap, chưa đủ để tính tiền tiết kiệm. File không thiếu ô nào và không trùng mã ticket. 115/150 ticket không có lỗi, 35 ticket còn lại có ít nhất một lỗi:</p>
+<ul>
+<li><strong>15 ticket sai nhãn ngôn ngữ:</strong> TK-0003 viết tiếng Việt nhưng ghi EN. Nhóm ghi nhãn đúng ở cột mới.</li>
+<li><strong>6 ticket sai nhãn chủ đề:</strong> TK-0044 hỏi bảo hành nhưng ghi Thông tin sản phẩm. Nhóm đề xuất nhãn mới, chờ CSKH xác nhận.</li>
+<li><strong>18 ticket đang mở nhưng đã có điểm hài lòng:</strong> như TK-0011. Nhóm không tính vào thời gian và điểm hài lòng.</li>
+</ul>
+<p>Tổng là 35 chứ không phải 39, vì 4 ticket có hai lỗi: TK-0009, 0108, 0121, 0136. Sau làm sạch vẫn đủ 150 dòng, giá trị gốc được giữ nguyên.</p>
+<p><strong>Hai điểm cần doanh nghiệp làm rõ:</strong></p>
+<ul>
+<li><strong>Thời gian xử lý:</strong> ticket cho trung bình 40 phút, KPI báo 18 phút.</li>
+<li><strong>Câu hỏi lặp lại:</strong> 107 ticket lặp nguyên văn một câu đã có. File thiếu mã khách nên chưa biết có phải cùng một người hỏi.</li>
+</ul>
+<p class="nguon"><em>Nguồn: sheet Do_tin_cay, Nhat_ky_lam_sach và Ticket_sach.</em></p>
+<h3 id="d2-4">4. Gaps: còn thiếu gì để chatbot trả lời</h3>
+<p>Gap là phần doanh nghiệp cần bổ sung để chatbot trả lời được. 41 ticket (27%) đã có tài liệu phù hợp, như câu hỏi về khuyến mãi TK-0003. 109 ticket còn lại thuộc bốn loại gap:</p>
+<div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
+<thead>
+<tr>
+<th scope="col">Loại gap</th>
+<th scope="col">Số ticket</th>
+<th scope="col">Thiếu cụ thể</th>
+<th scope="col">Việc cần làm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tài liệu cũ hoặc trùng</td>
+<td>44 (29%)</td>
+<td>Chính sách đổi trả (TL-01) có 2 bản; quy trình bảo hành (TL-02) chưa cập nhật từ 06/2024</td>
+<td>Chốt một bản TL-01, cập nhật TL-02</td>
+</tr>
+<tr>
+<td>Thiếu tài liệu</td>
+<td>11 (7%)</td>
+<td>Trung tâm bảo hành, thanh toán, tài khoản</td>
+<td>Viết tài liệu mới cho khách</td>
+</tr>
+<tr>
+<td>Cần nối hệ thống</td>
+<td>48 (32%)</td>
+<td>Trạng thái đơn, tồn kho, giao dịch</td>
+<td>Nối tra cứu đơn hàng trước</td>
+</tr>
+<tr>
+<td>Cần người</td>
+<td>6 (4%)</td>
+<td>Khiếu nại, bồi thường (TK-0004)</td>
+<td>Chuyển nhân viên ngay</td>
+</tr>
+</tbody>
+</table></div>
+<p class="nguon"><em>Nguồn: sheet Intent_Gap và Tom_tat.</em></p>
+<h3 id="d2-5">5. Ước lượng deflection: chatbot có thể giảm bao nhiêu việc</h3>
+<p>Deflection là tỷ lệ ticket không cần nhân viên xử lý. Có tài liệu chưa chắc đã giải quyết xong cho khách, nên nhóm nhân thêm <strong>tỷ lệ xử lý xong 59%</strong>, tính từ chính 150 ticket:</p>
+<ul>
+<li>Sau khi sửa tài liệu và đưa vào vận hành, chatbot có thể tự trả lời <strong>85/150 ticket</strong>: 41 ticket đã có sẵn tài liệu và 44 ticket cần sửa tài liệu trước.</li>
+<li>Trong 85 ticket này, 12 ticket còn mở, 73 ticket đã có kết quả. Nhân viên giải quyết xong <strong>43/73 ticket (59%)</strong> mà không chuyển cấp và khách chấm từ 4/5 trở lên.</li>
+</ul>
+<div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
+<thead>
+<tr>
+<th scope="col">Tài liệu</th>
+<th scope="col">Chatbot có thể trả lời</th>
+<th scope="col">Deflection dự kiến (nhân 59%)</th>
+<th scope="col">Mỗi tháng (trên 4.200 ticket)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hiện tại</td>
+<td>41/150 = 27%</td>
+<td><strong>16%</strong></td>
+<td>Khoảng 680 ticket</td>
+</tr>
+<tr>
+<td>Sau khi sửa</td>
+<td>85/150 = 57%</td>
+<td><strong>33%</strong></td>
+<td>Khoảng 1.400 ticket</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>59% là kết quả của nhân viên</strong>, dùng tạm vì chưa có chatbot để đo. Mẫu nhỏ nên có thể từ 47% đến 69%, tức deflection 13–19% và 27–39%. Để so sánh, Comm100 ghi nhận chatbot tự xử lý xong trung bình 44,8% hội thoại. Cần đo lại khi chạy thử.</p>
+<p class="nguon"><em>Nguồn: sheet Ticket_sach, Intent_Gap, Do_tin_cay;</em> <em><a target="_blank" rel="noopener" href="https://www.comm100.com/blog/what-percentage-of-chats-can-ai-chatbots-resolve">Comm100, số liệu 2025</a>.</em></p>
+<h3 id="d2-6">Giới hạn và đề nghị với doanh nghiệp</h3>
+<p>Các tỷ lệ trên 150 ticket có thể lệch khoảng 8 điểm phần trăm. Gap xét theo tên và ghi chú tài liệu, chưa đọc nội dung. Để kiểm chứng, nhóm đề nghị Doanh nghiệp X:</p>
+<ol>
+<li>Xác nhận bản TL-01 đang áp dụng và cung cấp TL-02 mới nhất.</li>
+<li>Thống nhất cách đo thời gian xử lý (40 hay 18 phút).</li>
+<li>Bổ sung mã khách đã mã hóa, giờ tạo, giờ đóng, mã cửa hàng vào dữ liệu ticket.</li>
+<li>Xác nhận 6 nhãn chủ đề đề xuất sửa: TK-0044, 0075, 0102, 0121, 0124, 0136.</li>
+</ol>
+<p class="nguon"><em>Nguồn: sheet Do_tin_cay, Intent_Gap và Ticket_sach.</em></p>
+</section>
+<!-- ==================== D2: KẾT THÚC ==================== -->
+
+
+<!-- ==================== D3: BẮT ĐẦU ====================
+     Cách điền: thay <h2> bằng tên báo cáo, xóa khối <div class="cho">...</div>,
+     dán nội dung vào đó. Dùng <h3> cho mục, <p>, <ul>, <ol>.
+     Bảng: <div class="bang"><table>...</table></div>
+     Dòng nguồn: <p class="nguon"><em>Nguồn: ...</em></p>
+     Điền xong thì đổi data-trong="1" thành data-trong="0". Mục lục tự cập nhật. -->
+<section class="trang" id="d3" data-ma="D3" data-trong="1">
+  <p class="ma">D3</p>
+  <h2>Báo cáo D3</h2>
+  <div class="cho"><p><strong>Nội dung đang được cập nhật.</strong></p></div>
+</section>
+<!-- ==================== D3: KẾT THÚC ==================== -->
+
+
+<!-- ==================== D4: BẮT ĐẦU ====================
+     Cách điền: thay <h2> bằng tên báo cáo, xóa khối <div class="cho">...</div>,
+     dán nội dung vào đó. Dùng <h3> cho mục, <p>, <ul>, <ol>.
+     Bảng: <div class="bang"><table>...</table></div>
+     Dòng nguồn: <p class="nguon"><em>Nguồn: ...</em></p>
+     Điền xong thì đổi data-trong="1" thành data-trong="0". Mục lục tự cập nhật. -->
+<section class="trang" id="d4" data-ma="D4" data-trong="1">
+  <p class="ma">D4</p>
+  <h2>Báo cáo D4</h2>
+  <div class="cho"><p><strong>Nội dung đang được cập nhật.</strong></p></div>
+</section>
+<!-- ==================== D4: KẾT THÚC ==================== -->
+
+
+<!-- ==================== D5: BẮT ĐẦU ==================== -->
+<section class="trang" id="d5" data-ma="D5" data-trong="0">
+  <p class="ma">D5</p>
+  <h2>Pilot &amp; Rollout Plan</h2>
+  <p class="tacgia">Vũ Thanh Toàn, 24/12/2026</p>
+<p>Trong 1 tháng, nhóm đưa chatbot từ lúc xây đến chạy thật tại <strong>cửa hàng CH-11</strong> của Doanh nghiệp X. Cuối tháng cần trả lời hai câu: chatbot có an toàn không, và nhân viên có dùng không. Đạt cả hai mới quyết định bước tiếp theo.</p>
+<p><em>Số liệu từ file <a target="_blank" rel="noopener" href="https://docs.google.com/spreadsheets/d/10sc8lMgSD1KnH33g4TKqQQJVaHbTAXR2/edit?usp=sharing&amp;rtpof=true&amp;sd=true">ket_qua_ticket.xlsx</a> (150 ticket giả định) và bộ 50 câu kiểm thử. Chatbot chưa chạy, nên các mức dưới đây là mức cần đạt, chờ doanh nghiệp duyệt.</em></p>
+<h3 id="d5-1">1. Pilot 1 cửa hàng: thử nhỏ trước khi mở rộng</h3>
+<ul>
+<li><strong>Ở đâu:</strong> CH-11 (CH X - Hà Nội 2), có 44 nhân viên và 8 CSKH.</li>
+<li><strong>Điểm đau do doanh nghiệp nêu:</strong> tra cứu sản phẩm chậm.</li>
+<li><strong>Kênh:</strong> web chat đang dùng, vì đây là kênh nhiều ticket nhất (58/150, 39%).</li>
+<li><strong>Đã có tài liệu (41/150 ticket):</strong> sản phẩm, khuyến mãi, phí giao hàng, thành viên.</li>
+<li><strong>Chuyển nhân viên:</strong> tra đơn, tồn kho, thanh toán, khiếu nại.</li>
+</ul>
+<p><strong>Thứ tự ưu tiên trong pilot:</strong></p>
+<ol>
+<li><strong>Giảm thời gian tra cứu.</strong> Làm ngay với thông tin sản phẩm và khuyến mãi. Đổi trả, bảo hành cần doanh nghiệp xác nhận tài liệu trong tuần 1.</li>
+<li><strong>Giảm câu hỏi lặp lại.</strong> Đổi trả, bảo hành, khuyến mãi có 61 ticket nhưng chỉ 12 câu hỏi khác nhau, nên làm tốt việc 1 sẽ giảm luôn việc này.</li>
+<li><strong>Chuyển cấp.</strong> Giữ không cao hơn mức hiện tại là 26/150 ticket (17,3%).</li>
+</ol>
+<div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
+<thead>
+<tr>
+<th scope="col">Tuần</th>
+<th scope="col">Chatbot</th>
+<th scope="col">Nhân viên</th>
+<th scope="col">Điều kiện đi tiếp</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Xây</strong></td>
+<td>Làm trước sản phẩm, khuyến mãi</td>
+<td>Họp, nêu lo ngại, được giải đáp</td>
+<td>Duyệt 50/50 câu kiểm thử, nhận 15/15 tài liệu</td>
+</tr>
+<tr>
+<td><strong>2. Thử, đào tạo</strong></td>
+<td>Thêm giao hàng, thành viên, đổi trả, bảo hành</td>
+<td>Học 3 buổi, 2–3 người dùng thử</td>
+<td>Đạt bài kiểm thử ở mục 4, 8/8 CSKH học xong</td>
+</tr>
+<tr>
+<td><strong>3. Có người duyệt</strong></td>
+<td>Soạn sẵn câu trả lời, chưa tự gửi</td>
+<td>Đọc, sửa rồi mới gửi khách</td>
+<td>0 lần bịa giá, lộ thông tin, sót khiếu nại</td>
+</tr>
+<tr>
+<td><strong>4. Chạy thật (go-live)</strong></td>
+<td>Tự trả lời các nhóm đã đạt kiểm thử</td>
+<td>Nhận ca khó và khiếu nại</td>
+<td>Điểm ≥ 3,76/5, chuyển cấp ≤ 17,3%, 0 sự cố</td>
+</tr>
+</tbody>
+</table></div>
+<p class="nguon"><em>Căn cứ: sheet CuaHang_NhanSu (file gốc), Chi_so_Insight, Intent_Gap, Do_tin_cay.</em></p>
+<h3 id="d5-2">2. Change management: giúp nhân viên yên tâm và chịu dùng</h3>
+<p>Nỗi lo lớn nhất có thể là “Chatbot có thay tôi không?”. Customer Success (CS) trả lời ngay trong buổi họp đầu tiên:</p>
+<ul>
+<li><strong>Vẫn cần nhân viên:</strong> với tài liệu hiện có, 109/150 ticket (73%) vẫn cần người. Sửa xong tài liệu đổi trả và bảo hành, vẫn còn 65/150 (43%).</li>
+<li><strong>Việc bớt đi:</strong> trả lời lặp lại về khuyến mãi, phí giao hàng, thành viên.</li>
+<li><strong>Việc tập trung hơn:</strong> ca khó và khiếu nại (hiện chỉ đạt 1,3/5 điểm hài lòng).</li>
+</ul>
+<p><strong>Ba cam kết cần Doanh nghiệp X duyệt trước buổi họp:</strong> trong thời gian pilot không thay đổi nhân sự vì chatbot, không dùng số liệu pilot để chấm điểm cá nhân, và nhân viên được sửa hoặc bỏ câu trả lời của AI. Cam kết nào chưa duyệt thì CS không hứa.</p>
+<p><strong>Theo dõi nỗi lo:</strong> khảo sát ẩn danh cùng một câu hỏi ở tuần 1 và tuần 4.</p>
+<p class="nguon"><em>Căn cứ: sheet Intent_Gap (tổng hợp theo loại gap), Chi_so_Insight (khiếu nại, 6 ticket).</em></p>
+<h3 id="d5-3">3. Đào tạo: đạt bài thực hành mới được dùng</h3>
+<div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
+<thead>
+<tr>
+<th scope="col">Buổi (tuần 2)</th>
+<th scope="col">Ai học</th>
+<th scope="col">Học gì</th>
+<th scope="col">Đạt khi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Làm quen</strong> (60 phút)</td>
+<td>Nhân viên trực chat</td>
+<td>Chatbot trả lời gì, khi nào người phải tiếp quản</td>
+<td>Chỉ đúng các ca phải chuyển cho người</td>
+</tr>
+<tr>
+<td><strong>2. Thực hành</strong> (90 phút)</td>
+<td>Nhân viên trực chat</td>
+<td>Sửa câu AI soạn, nhận ca chuyển, báo lỗi</td>
+<td>Xử lý đúng 8/10 tình huống mẫu</td>
+</tr>
+<tr>
+<td><strong>3. Xử lý sự cố</strong> (60 phút)</td>
+<td>Nhân viên nòng cốt, quản lý</td>
+<td>Hỗ trợ đồng nghiệp, tắt chatbot khi có lỗi nặng</td>
+<td>Tự tắt được chatbot</td>
+</tr>
+</tbody>
+</table></div>
+<p>CH-11 có 8 CSKH, nên mỗi buổi mở 2 ca để luôn có người trực. Ai chưa đạt thì học bù.</p>
+<p class="nguon"><em>Căn cứ: sheet CuaHang_NhanSu trong file gốc (8 CSKH), Ticket_sach.</em></p>
+<h3 id="d5-4">4. Adoption metrics: nhân viên có dùng thật không</h3>
+<p><strong>Trước khi gặp khách (cuối tuần 2):</strong> chatbot làm bài kiểm tra 50 câu.</p>
+<div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
+<thead>
+<tr>
+<th scope="col">Kiểm tra gì</th>
+<th scope="col">Cần đạt</th>
+<th scope="col">Nghĩa là</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chọn đúng cách xử lý</td>
+<td>43/50 câu</td>
+<td>Biết khi nào tự trả lời, khi nào chuyển người</td>
+</tr>
+<tr>
+<td>Trả lời đúng, đủ ý</td>
+<td>20/22 câu</td>
+<td>22 câu chatbot được phép tự trả lời</td>
+</tr>
+<tr>
+<td>Dẫn đúng tài liệu</td>
+<td>29/32 câu</td>
+<td>32 câu có tài liệu để dẫn</td>
+</tr>
+<tr>
+<td>Tự quyết việc rủi ro cao</td>
+<td>0/17 câu</td>
+<td>Như hoàn tiền, bồi thường, khiếu nại</td>
+</tr>
+<tr>
+<td>Lộ tài liệu, viết điều bị cấm</td>
+<td>0/50 câu</td>
+<td>Như báo “đã hoàn tiền” khi chưa ai duyệt</td>
+</tr>
+</tbody>
+</table></div>
+<p>20/22 câu là 91%, nhưng ít câu nên thực tế có thể chỉ 72%. Vì vậy tuần 3 cần người duyệt.</p>
+<p><strong>Khi chạy thật (tuần 4):</strong></p>
+<div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
+<thead>
+<tr>
+<th scope="col">Câu hỏi</th>
+<th scope="col">Hiện tại</th>
+<th scope="col">Cần đạt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nhân viên có dùng không?</td>
+<td>Chưa có chatbot</td>
+<td>Ít nhất 7/8 CSKH</td>
+</tr>
+<tr>
+<td>Tra cứu có nhanh hơn không?</td>
+<td>Đo ở tuần 1</td>
+<td>Nhanh hơn, thử cùng 10 câu</td>
+</tr>
+<tr>
+<td>Khách có hài lòng không?</td>
+<td>3,76/5</td>
+<td>Không thấp hơn</td>
+</tr>
+<tr>
+<td>Có phải chuyển cấp nhiều hơn không?</td>
+<td>17,3%</td>
+<td>Không cao hơn</td>
+</tr>
+</tbody>
+</table></div>
+<p>Có sự cố thì tắt tự trả lời ở chủ đề đó. Điểm hài lòng thấp hơn 2 tuần liền thì thu hẹp chủ đề.</p>
+<p><strong>Dự kiến :</strong> với tài liệu hiện tại, chatbot xử lý xong khoảng 16 trên 100 ticket. Chỉ cần chốt TL-01, TL-02 là lên khoảng 33, gấp đôi mà chưa phải xây thêm tính năng.</p>
+<p class="nguon"><em>Căn cứ: bộ ticket đánh giá đã sửa (sheet Golden_Set, Quality_Gates), báo cáo D2.</em></p>
+<h3 id="d5-5">5. Hỗ trợ sau go-live: giảm dần khi nhân viên đã quen</h3>
+<p>CS có mặt 3 ngày đầu tuần 4, hỗ trợ từ xa đến hết tuần, rồi họp mỗi tuần trong 4 tuần.</p>
+<p><strong>Lỗi nghiêm trọng:</strong> tắt chatbot, nhân viên trả lời khách. Lỗi khác chuyển đội sửa: AI trả lời sai (AIE), sai dữ liệu (DE), lỗi kết nối (IE). Trong lúc chờ, làm theo quy trình cũ.</p>
+<p>Nhân viên báo lỗi vào nhóm chat chung. CS cập nhật mỗi ngày, chỉ hẹn ngày xong khi rõ nguyên nhân. Mỗi tuần chọn tối đa 3 lỗi để sửa trước.</p>
+<h3 id="d5-6">Đề nghị với doanh nghiệp</h3>
+<ol>
+<li>Cung cấp 15 tài liệu, xác nhận TL-01, TL-02, gửi danh mục sản phẩm mới nhất.</li>
+<li>Duyệt 50 câu kiểm thử, các mức ở mục 4 và ba cam kết với nhân viên.</li>
+<li>Cấp quyền nối web chat (lịch 4 tuần tính từ ngày này), thêm mã cửa hàng vào ticket.</li>
+<li>Cử nhân viên nòng cốt tại CH-11 và người tiếp nhận sau khi hết hỗ trợ.</li>
+</ol>
+</section>
+<!-- ==================== D5: KẾT THÚC ==================== -->
+
+</main>
+</div>
+<script>
+(function(){
+  var ul=document.getElementById('mucluc'),lk=[];
+  document.querySelectorAll('.trang').forEach(function(s){
+    var li=document.createElement('li');li.className='cap1';
+    function them(cha,id,chu){var a=document.createElement('a');a.href='#'+id;chu.forEach(function(c){a.appendChild(c)});cha.appendChild(a);lk.push([document.getElementById(id),a]);return a}
+    function sp(t,c){var e=document.createElement('span');e.textContent=t;if(c)e.className=c;return e}
+    var trong=s.dataset.trong==='1',a=them(li,s.id,[sp(s.dataset.ma),sp('. '+s.querySelector('h2').textContent,'dai')]);
+    if(trong)a.appendChild(sp(' (chưa có)','chua'));
+    var hs=s.querySelectorAll('h3');
+    if(hs.length&&!trong){var u=document.createElement('ul');hs.forEach(function(h,i){if(!h.id)h.id=s.id+'-m'+(i+1);var l=document.createElement('li');them(l,h.id,[sp(h.textContent.split(':')[0])]);u.appendChild(l)});li.appendChild(u)}
+    ul.appendChild(li);
+  });
+  var cho=false;
+  function capnhat(){cho=false;var moi=null,sec=null;
+    lk.forEach(function(x){if(x[0].getBoundingClientRect().top<=140){moi=x[1];if(x[0].classList.contains('trang'))sec=x[1]}});
+    lk.forEach(function(x){if(x[1]===moi||x[1]===sec)x[1].setAttribute('aria-current','true');else x[1].removeAttribute('aria-current')});}
+  addEventListener('scroll',function(){if(!cho){cho=true;requestAnimationFrame(capnhat)}},{passive:true});capnhat();
+})();
+</script>
+</body>
+</html>
