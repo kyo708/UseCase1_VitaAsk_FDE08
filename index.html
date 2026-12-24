@@ -71,6 +71,46 @@ th{background:var(--dau);font-weight:600}
  .trang{break-before:page}
  h3{break-after:avoid}tr{break-inside:avoid}.bang{overflow:visible}table{font-size:10pt}
 }
+
+.sodo{margin:20px 0 22px;font-size:14.5px;line-height:1.45}
+.o{border:1px solid #a9bfd6;background:#eef3fb;border-radius:8px;padding:12px 14px;text-align:center}
+.o strong{display:block;color:#174a7c;font-size:16px}
+.o span{color:var(--phu)}
+.o.vua{max-width:400px;margin:0 auto}
+.o.xanh{background:#e6f4ed;border-color:#8cc3aa}.o.xanh strong,.xanh-chu{color:#17624a}
+.o.cam{background:#fdf1e0;border-color:#e2b777}.o.cam strong,.cam-chu{color:#87480f}
+.o.dam{background:#173d63;border-color:#173d63}.o.dam strong{color:#fff}.o.dam span{color:#dbe6f0}
+.o.trang-o{background:#fff}
+.mt{display:block;text-align:center;height:28px;margin:4px 0}
+.mt svg{display:inline-block;fill:none;stroke:#6b8494;stroke-width:1.8}
+.gap{display:block;width:100%;height:auto;margin:3px 0;fill:none;stroke:#6b8494;stroke-width:1.8}
+.mt.chi-dt{display:none}
+.hang3{display:grid;grid-template-columns:1fr 28px 1fr 28px 1fr;align-items:center}
+.hang3 .o{height:100%}
+.mt.ngang{margin:0;transform:rotate(-90deg)}
+.nhanh{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin-top:10px}
+.nhanh>div{display:flex;flex-direction:column}
+.nhanh .o{flex:1}
+.nhan-nhanh{margin:0;text-align:center;font-weight:600}
+.mang{border:1.5px dashed #8fa9b5;border-radius:10px;background:#eef3f5;padding:14px 16px 18px}
+.ten-mang{margin:0 0 10px;font-weight:600;color:var(--phu)}
+.cot3{display:grid;grid-template-columns:repeat(3,1fr);gap:0 14px}
+.cot3>div{display:flex;flex-direction:column}.cot3 .o{flex:1}
+@media(max-width:600px){
+ .hang3{display:block}.hang3 .o{height:auto}.mt.ngang{transform:none;margin:4px 0}
+ .nhanh{gap:0 10px}.gap{display:none}.mt.chi-dt{display:block}
+ .mang{padding:12px 8px}.cot3{gap:0 6px}.cot3 .o{padding:8px 4px;font-size:13px}.cot3 .o strong{font-size:14px}
+ .bang table.gon{min-width:0}
+ .o{padding:10px}
+}
+@media print{.o,.mang{break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+.kt svg{display:block;width:100%;min-width:640px;height:auto}
+.kt text{text-anchor:middle}.kt .t{font-size:15.5px;font-weight:600}.kt .s{font-size:12.5px;fill:#54616f}.kt .l{text-anchor:start}
+.hang4{display:grid;grid-template-columns:1fr 24px 1fr 24px 1fr 24px 1fr;align-items:center}
+.hang4 .o{height:100%;padding:10px 8px}.hang4 .o strong{font-size:14.5px}.hang4 .o span{font-size:13px}
+.nhanh3{margin-top:10px}.nhanh3 .nhan-nhanh{font-weight:400;font-size:13.5px;color:var(--phu);min-height:42px;display:flex;align-items:end;justify-content:center}
+@media(max-width:600px){.hang4{display:block}.hang4 .o{height:auto}.nhanh3 .nhan-nhanh{font-size:12.5px;min-height:56px}}
 </style>
 </head>
 <body>
@@ -79,16 +119,191 @@ th{background:var(--dau);font-weight:600}
 <main>
 <header><h1>Chatbot CSKH cho Doanh nghiệp X</h1><p>Bộ báo cáo dự án, từ khảo sát nhu cầu đến kế hoạch chạy thử tại cửa hàng.</p></header>
 
-<!-- ==================== D1: BẮT ĐẦU ====================
-     Cách điền: thay <h2> bằng tên báo cáo, xóa khối <div class="cho">...</div>,
-     dán nội dung vào đó. Dùng <h3> cho mục, <p>, <ul>, <ol>.
-     Bảng: <div class="bang"><table>...</table></div>
-     Dòng nguồn: <p class="nguon"><em>Nguồn: ...</em></p>
-     Điền xong thì đổi data-trong="1" thành data-trong="0". Mục lục tự cập nhật. -->
-<section class="trang" id="d1" data-ma="D1" data-trong="1">
+<!-- ==================== D1: BẮT ĐẦU ==================== -->
+<section class="trang" id="d1" data-ma="D1" data-trong="0">
   <p class="ma">D1</p>
   <h2>Discovery &amp; Scoping</h2>
-  <div class="cho"><p><strong>Nội dung đang được cập nhật.</strong></p><p>Dự kiến gồm:</p><ul><li>Bối cảnh</li><li>Mục tiêu</li><li>Success metrics</li><li>Phạm vi</li><li>Bên liên quan</li></ul></div>
+  <p class="tacgia">FDE Lead: Nguyễn Quang Dũng, 24/12/2026</p>
+<p>Nhóm đề xuất thử chatbot 1 tháng tại cửa hàng CH-11 để giảm tải cho đội chăm sóc khách hàng (CSKH). <em>Số liệu từ 150 ticket giả định; phạm vi và mức cần đạt chờ Doanh nghiệp X duyệt.</em></p>
+<h3 id="d1-1">1. Bối cảnh: ba vấn đề của CSKH</h3>
+<div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
+<thead>
+<tr>
+<th scope="col">Vấn đề</th>
+<th scope="col">Số liệu</th>
+<th scope="col">Ảnh hưởng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Quá tải</strong></td>
+<td>Khoảng 4.200 ticket/tháng, trung bình 40 phút/ticket (KPI ghi 18)</td>
+<td>Khối lượng việc lớn, khó trả lời kịp</td>
+</tr>
+<tr>
+<td><strong>Tra cứu lâu</strong></td>
+<td>85/150 ticket (57%) có thể trả lời từ tài liệu. CH-11 nêu tra cứu sản phẩm chậm</td>
+<td>Có thể tra sẵn nhưng nhân viên vẫn phải tự tìm</td>
+</tr>
+<tr>
+<td><strong>Lặp lại, chuyển cấp</strong></td>
+<td>107/150 ticket lặp một câu đã có; 26/150 (17,3%) chuyển cấp</td>
+<td>Trả lời lại nhiều lần, ca khó dồn lên trên</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="d1-2">2. Mục tiêu sau 1 tháng</h3>
+<ol>
+<li><strong>Tra cứu nhanh hơn</strong> so với trước pilot.</li>
+<li><strong>Bớt câu lặp lại:</strong> chatbot tự trả lời an toàn các câu đơn giản đã có tài liệu.</li>
+<li><strong>Đủ số liệu</strong> để Doanh nghiệp X quyết định mở rộng, sửa tiếp hay dừng.</li>
+</ol>
+<h3 id="d1-3">3. Success metrics: thế nào là thành công</h3>
+<div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
+<thead>
+<tr>
+<th scope="col">Chỉ số</th>
+<th scope="col">Hiện tại</th>
+<th scope="col">Cần đạt ở tuần 4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thời gian tra cùng 10 câu</td>
+<td>Đo ở tuần 1</td>
+<td>Nhanh hơn</td>
+</tr>
+<tr>
+<td>Số CSKH dùng chatbot</td>
+<td>Chưa có chatbot</td>
+<td>Ít nhất 7/8 người</td>
+</tr>
+<tr>
+<td>Điểm hài lòng của khách</td>
+<td>3,76/5</td>
+<td>Không thấp hơn</td>
+</tr>
+<tr>
+<td>Tỷ lệ chuyển cấp</td>
+<td>17,3%</td>
+<td>Không cao hơn</td>
+</tr>
+<tr>
+<td>Bịa giá, lộ thông tin, sót khiếu nại</td>
+<td>Chưa đo</td>
+<td>0 trường hợp</td>
+</tr>
+</tbody>
+</table></div>
+<p class="nguon"><em>Căn cứ: báo cáo D2, D4, D5; sheet CuaHang_NhanSu trong file gốc (CH-11).</em></p>
+<h3 id="d1-4">4. Phạm vi pilot</h3>
+<div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">Làm</th>
+<th scope="col">Không làm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Nơi thử</strong></td>
+<td>CH-11 (8 CSKH), web chat</td>
+<td>Cửa hàng khác, kênh khác</td>
+</tr>
+<tr>
+<td><strong>Chủ đề AI trả lời</strong></td>
+<td>Sản phẩm, khuyến mãi, giao hàng, thành viên. Thêm đổi trả, bảo hành khi tài liệu được xác nhận</td>
+<td>Hoàn tiền, bồi thường, khiếu nại: nhân viên xử lý</td>
+</tr>
+<tr>
+<td><strong>Hệ thống</strong></td>
+<td>Vita Ask, trang quản trị đang có</td>
+<td>AI mới, app mới, tổng đài tự nói</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Cách mở dần:</strong> tuần 1–2 xây và kiểm thử, tuần 3 nhân viên duyệt mọi câu, tuần 4 AI tự trả lời nhóm câu đã đạt kiểm thử. Việc ngoài bảng này cần Doanh nghiệp X duyệt riêng.</p>
+<h3 id="d1-5">5. Bên liên quan và phân công</h3>
+<p><strong>Phía Doanh nghiệp X</strong> (tên chờ xác nhận): Trưởng CSKH duyệt câu kiểm thử và mức cần đạt; IT cấp quyền web chat, CRM, POS, V-ID; An toàn thông tin duyệt quyền xem tài liệu; người phụ trách chính sách xác nhận tài liệu đổi trả (TL-01), bảo hành (TL-02).</p>
+<p><strong>Phía nhóm FDE:</strong> Lead và IE Nguyễn Quang Dũng, SA Võ Thị Phương Nhung, DE và CS Vũ Thanh Toàn, AIE Võ Thị Kim Ý.</p>
+<div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
+<thead>
+<tr>
+<th scope="col">Báo cáo</th>
+<th scope="col">Lead</th>
+<th scope="col">SA</th>
+<th scope="col">DE</th>
+<th scope="col">AIE</th>
+<th scope="col">IE</th>
+<th scope="col">CS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D1 Discovery &amp; Scoping</td>
+<td>A/R</td>
+<td>C</td>
+<td>C</td>
+<td>C</td>
+<td>C</td>
+<td>C</td>
+</tr>
+<tr>
+<td>D2 Data Assessment</td>
+<td>C</td>
+<td>C</td>
+<td>A/R</td>
+<td>C</td>
+<td>I</td>
+<td>I</td>
+</tr>
+<tr>
+<td>D3 Solution Design</td>
+<td>C</td>
+<td>A/R</td>
+<td>C</td>
+<td>C</td>
+<td>R</td>
+<td>I</td>
+</tr>
+<tr>
+<td>D4 Evaluation Plan</td>
+<td>C</td>
+<td>C</td>
+<td>C</td>
+<td>A/R</td>
+<td>C</td>
+<td>C</td>
+</tr>
+<tr>
+<td>D5 Pilot &amp; Rollout</td>
+<td>C</td>
+<td>C</td>
+<td>I</td>
+<td>C</td>
+<td>R</td>
+<td>A/R</td>
+</tr>
+<tr>
+<td>D6 Final Presentation</td>
+<td>A/R</td>
+<td>R</td>
+<td>R</td>
+<td>R</td>
+<td>R</td>
+<td>R</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>R: làm trực tiếp. A: chịu trách nhiệm cuối cùng. C: được hỏi ý kiến. I: được thông báo.</em></p>
+<h3 id="d1-6">6. Ba rủi ro lớn nhất (cùng 20/25 điểm)</h3>
+<ul>
+<li><strong>Kênh chat không có API hoặc quyền (R01):</strong> thử nhận, gửi tin trước khi cam kết.</li>
+<li><strong>Trang quản trị không gắn được chatbot (R02):</strong> dựng bản thử sớm.</li>
+<li><strong>Tài liệu thiếu hoặc cũ, AI trả lời sai (R05):</strong> thiếu căn cứ thì chuyển nhân viên.</li>
+</ul>
+<p class="nguon"><em>Căn cứ phạm vi và rủi ro: <a target="_blank" rel="noopener" href="https://docs.google.com/spreadsheets/d/1DkG8q53RkfUmbwh0V23K-FoOyLCdJpz6hiS4RiKk798/edit">Risk Log và Decision Log</a>.</em></p>
 </section>
 <!-- ==================== D1: KẾT THÚC ==================== -->
 
@@ -247,30 +462,311 @@ th{background:var(--dau);font-weight:600}
 <!-- ==================== D2: KẾT THÚC ==================== -->
 
 
-<!-- ==================== D3: BẮT ĐẦU ====================
-     Cách điền: thay <h2> bằng tên báo cáo, xóa khối <div class="cho">...</div>,
-     dán nội dung vào đó. Dùng <h3> cho mục, <p>, <ul>, <ol>.
-     Bảng: <div class="bang"><table>...</table></div>
-     Dòng nguồn: <p class="nguon"><em>Nguồn: ...</em></p>
-     Điền xong thì đổi data-trong="1" thành data-trong="0". Mục lục tự cập nhật. -->
-<section class="trang" id="d3" data-ma="D3" data-trong="1">
+<!-- ==================== D3: BẮT ĐẦU ==================== -->
+<section class="trang" id="d3" data-ma="D3" data-trong="0">
   <p class="ma">D3</p>
-  <h2>Báo cáo D3</h2>
-  <div class="cho"><p><strong>Nội dung đang được cập nhật.</strong></p></div>
+  <h2>Solution Design</h2>
+  <p class="tacgia">SA: Võ Thị Phương Nhung. IE: Nguyễn Quang Dũng, 24/12/2026</p>
+<p>Chatbot tự trả lời câu tra cứu đơn giản, nhân viên giữ các ca rủi ro và khiếu nại. Hệ thống dùng lại Vita Ask, CRM, POS và trang quản trị đang có, chỉ xây mới phần kết nối và điều phối.</p>
+<p><em>Các API trong báo cáo là giả lập, chờ doanh nghiệp xác nhận. Căn cứ ghi ở cuối mỗi mục.</em></p>
+<h3 id="d3-1">1. Kiến trúc: bốn thành phần chính</h3>
+<p>Khách vẫn nhắn trên kênh quen dùng, nhân viên vẫn làm trên trang quản trị hiện có. Nhóm làm mới ba phần màu xanh dương và dùng lại Vita Ask.</p>
+<div class="bang kt" tabindex="0" role="region" aria-label="Sơ đồ kiến trúc"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="Sơ đồ kiến trúc: kênh khách hàng nối Integration Service, AI CSKH Backend, Vita Ask, CRM, POS và trang quản trị">
+
+<defs><marker id="kta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5d7486"/></marker></defs>
+<rect width="900" height="540" fill="#fff"/>
+<rect x="20" y="16" width="860" height="98" rx="12" fill="#e9f4ec" stroke="#7fb08f" stroke-width="1.6"/><text x="450" y="42" class="t" fill="#1f5a3d">Kênh khách hàng hiện có</text>
+<rect x="38" y="56" width="160" height="42" rx="8" fill="#fff" stroke="#7fb08f" stroke-width="1.4"/><text x="118" y="82" class="t" style="font-size:14.5px" fill="#1f5a3d">Web chat</text><rect x="204" y="56" width="160" height="42" rx="8" fill="#fff" stroke="#7fb08f" stroke-width="1.4"/><text x="284" y="82" class="t" style="font-size:14.5px" fill="#1f5a3d">Messenger</text><rect x="370" y="56" width="160" height="42" rx="8" fill="#fff" stroke="#7fb08f" stroke-width="1.4"/><text x="450" y="82" class="t" style="font-size:14.5px" fill="#1f5a3d">Email</text><rect x="536" y="56" width="160" height="42" rx="8" fill="#fff" stroke="#7fb08f" stroke-width="1.4"/><text x="616" y="82" class="t" style="font-size:14.5px" fill="#1f5a3d">Zalo</text><rect x="702" y="56" width="160" height="42" rx="8" fill="#fff" stroke="#7fb08f" stroke-width="1.4"/><text x="782" y="82" class="t" style="font-size:14.5px" fill="#1f5a3d">Hotline</text>
+<path d="M450 116V146" fill="none" stroke="#5d7486" stroke-width="1.8" marker-end="url(#kta)" marker-start="url(#kta)"/>
+<rect x="290" y="148" width="320" height="62" rx="10" fill="#e7effb" stroke="#6f9bd1" stroke-width="1.6"/><text x="450.0" y="175.0" class="t" fill="#1c4a80">Integration Service</text><text x="450.0" y="196.0" class="s">Nhận tin, gửi trả lời đúng kênh</text>
+<path d="M450 212V242" fill="none" stroke="#5d7486" stroke-width="1.8" marker-end="url(#kta)" marker-start="url(#kta)"/>
+<rect x="290" y="244" width="320" height="70" rx="10" fill="#e7effb" stroke="#6f9bd1" stroke-width="1.6"/><text x="450.0" y="275.0" class="t" fill="#1c4a80">AI CSKH Backend</text><text x="450.0" y="296.0" class="s">Phân loại, chọn cách xử lý ticket</text>
+<rect x="20" y="244" width="220" height="70" rx="10" fill="#e9f4ec" stroke="#7fb08f" stroke-width="1.6"/><text x="130.0" y="275.0" class="t" fill="#1f5a3d">Vita Ask</text><text x="130.0" y="296.0" class="s">Tra tài liệu, kèm nguồn</text><path d="M242 279H288" fill="none" stroke="#5d7486" stroke-width="1.8" marker-end="url(#kta)" marker-start="url(#kta)"/>
+<rect x="660" y="244" width="220" height="70" rx="10" fill="#e9f4ec" stroke="#7fb08f" stroke-width="1.6"/><text x="770.0" y="275.0" class="t" fill="#1f5a3d">CRM, POS</text><text x="770.0" y="296.0" class="s">Đơn hàng, sản phẩm, tồn kho</text><path d="M612 279H658" fill="none" stroke="#5d7486" stroke-width="1.8" marker-end="url(#kta)" marker-start="url(#kta)"/>
+<path d="M390 316V340H240V364" fill="none" stroke="#5d7486" stroke-width="1.8" marker-end="url(#kta)" marker-start="url(#kta)"/><path d="M510 316V340H670V364" fill="none" stroke="#5d7486" stroke-width="1.8" marker-end="url(#kta)" marker-start="url(#kta)"/>
+<rect x="60" y="366" width="360" height="118" rx="12" fill="#e9f4ec" stroke="#7fb08f" stroke-width="1.6"/><text x="240" y="392" class="t" fill="#1f5a3d">Trang quản trị hiện có</text>
+<rect x="80" y="406" width="320" height="62" rx="10" fill="#e7effb" stroke="#6f9bd1" stroke-width="1.6"/><text x="240.0" y="433.0" class="t" fill="#1c4a80">AI Admin Module</text><text x="240.0" y="454.0" class="s">Duyệt, phân công, tắt chatbot</text>
+<rect x="520" y="366" width="300" height="72" rx="10" fill="#f1f3f6" stroke="#a3adba" stroke-width="1.6"/><text x="670.0" y="398.0" class="t" fill="#3d4a5a">Trạng thái ticket và nhật ký</text><text x="670.0" y="419.0" class="s">Lưu lại mọi bước xử lý</text>
+<rect x="290" y="508" width="14" height="14" rx="3" fill="#e9f4ec" stroke="#7fb08f"/><text x="312" y="520" class="s l">Hiện có</text>
+<rect x="450" y="508" width="14" height="14" rx="3" fill="#e7effb" stroke="#6f9bd1"/><text x="472" y="520" class="s l">Phát triển mới</text>
+</svg></div>
+<h3 id="d3-2">2. Luồng xử lý: AI chỉ tự trả lời khi đủ căn cứ, rủi ro thấp</h3>
+<div class="sodo" role="group" aria-label="Sơ đồ luồng xử lý ticket">
+<div class="hang4"><div class="o "><strong>Khách hàng</strong><span>Gửi câu hỏi</span></div><span class="mt ngang" aria-hidden="true"><svg viewBox="0 0 24 28" width="24" height="28"><path d="M12 0 V26"/><path d="M7 21 L12 26 L17 21"/></svg></span><div class="o "><strong>AI CSKH Backend</strong><span>Che thông tin cá nhân</span></div><span class="mt ngang" aria-hidden="true"><svg viewBox="0 0 24 28" width="24" height="28"><path d="M12 0 V26"/><path d="M7 21 L12 26 L17 21"/></svg></span><div class="o "><strong>Vita Ask</strong><span>Lọc quyền rồi mới tìm</span></div><span class="mt ngang" aria-hidden="true"><svg viewBox="0 0 24 28" width="24" height="28"><path d="M12 0 V26"/><path d="M7 21 L12 26 L17 21"/></svg></span><div class="o "><strong>Kết quả</strong><span>Câu trả lời, nguồn, rủi ro</span></div></div>
+<svg class="gap" viewBox="0 0 690 40" aria-hidden="true"><path d="M615 2 V18 H345 V38"/><path d="M340 33 L345 38 L350 33"/></svg><span class="mt chi-dt" aria-hidden="true"><svg viewBox="0 0 24 28" width="24" height="28"><path d="M12 0 V26"/><path d="M7 21 L12 26 L17 21"/></svg></span>
+<div class="o cam vua"><strong>Xử lý thế nào?</strong><span>Xét căn cứ, rủi ro, quyền</span></div>
+<div class="cot3 nhanh3">
+<div><p class="nhan-nhanh">Đủ căn cứ, rủi ro thấp</p><span class="mt " aria-hidden="true"><svg viewBox="0 0 24 28" width="24" height="28"><path d="M12 0 V26"/><path d="M7 21 L12 26 L17 21"/></svg></span><div class="o xanh"><strong>AI tự trả lời</strong><span>Kèm nguồn tài liệu</span></div><span class="mt " aria-hidden="true"><svg viewBox="0 0 24 28" width="24" height="28"><path d="M12 0 V26"/><path d="M7 21 L12 26 L17 21"/></svg></span></div>
+<div><p class="nhan-nhanh">Rủi ro cao hoặc thiếu căn cứ</p><span class="mt " aria-hidden="true"><svg viewBox="0 0 24 28" width="24" height="28"><path d="M12 0 V26"/><path d="M7 21 L12 26 L17 21"/></svg></span><div class="o "><strong>Nhân viên duyệt</strong><span>Sửa câu AI soạn rồi gửi</span></div><span class="mt " aria-hidden="true"><svg viewBox="0 0 24 28" width="24" height="28"><path d="M12 0 V26"/><path d="M7 21 L12 26 L17 21"/></svg></span></div>
+<div><p class="nhan-nhanh">Trái quyền, ngoài phạm vi, vượt cấp</p><span class="mt " aria-hidden="true"><svg viewBox="0 0 24 28" width="24" height="28"><path d="M12 0 V26"/><path d="M7 21 L12 26 L17 21"/></svg></span><div class="o cam"><strong>Chuyển cấp</strong><span>Người có thẩm quyền xử lý</span></div><span class="mt " aria-hidden="true"><svg viewBox="0 0 24 28" width="24" height="28"><path d="M12 0 V26"/><path d="M7 21 L12 26 L17 21"/></svg></span></div>
+</div>
+<div class="o dam"><strong>Gửi phản hồi cho khách</strong><span>Đúng kênh khách đã nhắn. Khách muốn gặp nhân viên thì chuyển lại cho nhân viên duyệt</span></div>
+<span class="mt " aria-hidden="true"><svg viewBox="0 0 24 28" width="24" height="28"><path d="M12 0 V26"/><path d="M7 21 L12 26 L17 21"/></svg></span>
+<div class="o vua"><strong>Cập nhật CRM</strong><span>Lưu kết quả và nhật ký</span></div>
+</div>
+<p>Hệ thống cập nhật ticket. AI không tự hoàn tiền, không sửa đơn, không duyệt ngoại lệ. Lộ trình áp dụng từng bước nằm ở D5.</p>
+<p class="nguon"><em>Căn cứ: quy tắc chọn cách xử lý trong bộ đánh giá D4.</em></p>
+<h3 id="d3-3">3. Kết nối hệ thống: web chat, CRM và POS trước</h3>
+<p>48/150 ticket (32%) cần dữ liệu từ hệ thống như trạng thái đơn, tồn kho, giao dịch, nên chỉ có tài liệu là chưa đủ.</p>
+<div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
+<thead>
+<tr>
+<th scope="col">Hệ thống</th>
+<th scope="col">Cách nối</th>
+<th scope="col">Dùng để</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Web chat</strong></td>
+<td>API / Webhook</td>
+<td>Nhận câu hỏi, trả lời vào đúng hội thoại. Kênh nhiều ticket nhất (58/150)</td>
+</tr>
+<tr>
+<td><strong>CRM</strong></td>
+<td>GET /customers, /orders, /tickets; PATCH /tickets</td>
+<td>Tra khách hàng, đơn hàng; cập nhật kết quả ticket</td>
+</tr>
+<tr>
+<td><strong>POS</strong></td>
+<td>GET /products, /inventory</td>
+<td>Tra sản phẩm, tồn kho, là điểm đau của CH-11</td>
+</tr>
+<tr>
+<td><strong>Vita Ask</strong></td>
+<td>POST câu hỏi và vai trò người hỏi</td>
+<td>Nhận câu trả lời, mã tài liệu, mức rủi ro</td>
+</tr>
+<tr>
+<td><strong>Kênh nối sau</strong></td>
+<td>API của Messenger, Email, Zalo OA</td>
+<td>Messenger trước (29/150). Hotline vẫn do nhân viên trả lời</td>
+</tr>
+</tbody>
+</table></div>
+<p class="nguon"><em>Căn cứ: sheet Ticket_sach (kênh), Intent_Gap (48 ticket), CuaHang_NhanSu trong file gốc (CH-11).</em></p>
+<h3 id="d3-4">4. Đăng nhập V-ID, phân quyền và bảo mật</h3>
+<p>Nhân viên đăng nhập một lần bằng tài khoản V-ID (SSO). Hệ thống lấy vai trò từ V-ID để lọc tài liệu <strong>trước khi</strong> Vita Ask tìm kiếm, nên AI không đọc tới tài liệu người hỏi không được xem.</p>
+<div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
+<thead>
+<tr>
+<th scope="col">Người hỏi</th>
+<th scope="col">Đăng nhập</th>
+<th scope="col">Tài liệu được dùng (trên 25)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Khách hàng</td>
+<td>Không cần</td>
+<td>9 Công khai</td>
+</tr>
+<tr>
+<td>Nhân viên cửa hàng, CSKH</td>
+<td>V-ID</td>
+<td>9 Công khai và 11 Nội bộ</td>
+</tr>
+<tr>
+<td>Không ai trong pilot</td>
+<td></td>
+<td>5 Hạn chế, như bảng giá (TL-09)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Dữ liệu cá nhân:</strong> che tên, số điện thoại, email, địa chỉ trước khi gửi sang Vita Ask. Dữ liệu được mã hóa khi truyền và khi lưu.</li>
+<li><strong>Kết nối:</strong> mỗi hệ thống chỉ được cấp quyền vừa đủ. Khóa kết nối lưu ở kho riêng, tách môi trường thử và chạy thật.</li>
+<li><strong>Chống lừa AI:</strong> nội dung khách gửi không được coi là lệnh. Câu trả lời phải có nguồn và được kiểm tra điều cấm trước khi gửi.</li>
+</ul>
+<p class="nguon"><em>Căn cứ: sheet Tai_lieu trong bộ đánh giá D4. Quyền xem là giả định, chờ doanh nghiệp duyệt.</em></p>
+<h3 id="d3-5">5. Vận hành: ghi nhật ký, theo dõi và xử lý khi lỗi</h3>
+<p><strong>Hạ tầng:</strong> mọi kết nối bên ngoài đi qua một cổng chung (API Gateway). Backend và cơ sở dữ liệu nằm trong mạng riêng, Vita Ask được gọi qua kết nối bảo mật.</p>
+<p><strong>Nhật ký (logging):</strong> lưu câu hỏi đã che thông tin, câu trả lời, nguồn, người duyệt, kết quả gửi và mã cửa hàng.</p>
+<p><strong>Theo dõi (observability):</strong></p>
+<div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
+<thead>
+<tr>
+<th scope="col">Theo dõi</th>
+<th scope="col">Báo khi</th>
+<th scope="col">Xử lý</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tốc độ trả lời</td>
+<td>Hơn 5% số câu chậm quá 8 giây</td>
+<td>IE và AIE kiểm tra</td>
+</tr>
+<tr>
+<td>Kết nối Vita Ask, CRM, POS</td>
+<td>Lỗi liên tục 5 phút</td>
+<td>Chuyển câu hỏi cho nhân viên, IE sửa</td>
+</tr>
+<tr>
+<td>Lỗi nghiêm trọng: lộ tài liệu, bịa giá, hứa hoàn tiền</td>
+<td>Có 1 trường hợp</td>
+<td>Tắt chatbot, nhân viên trả lời</td>
+</tr>
+</tbody>
+</table></div>
+<p>Trưởng ca tắt được toàn bộ chatbot hoặc từng chủ đề ngay trên trang quản trị.</p>
+<p class="nguon"><em>Căn cứ: mốc 8 giây lấy từ D4. Mốc 5 phút là đề xuất của nhóm.</em></p>
+<h3 id="d3-6">Đề nghị với doanh nghiệp</h3>
+<ol>
+<li>Xác nhận web chat, CRM, POS có API không, ai cấp quyền và khi nào có.</li>
+<li>Cho biết cách nối V-ID và danh sách vai trò của nhân viên.</li>
+<li>Xác nhận Vita Ask có trả về nguồn và mức rủi ro không, dữ liệu được lưu ở đâu.</li>
+<li>Duyệt quyền xem tài liệu ở mục 4 và thời hạn lưu nhật ký.</li>
+</ol>
 </section>
 <!-- ==================== D3: KẾT THÚC ==================== -->
 
 
-<!-- ==================== D4: BẮT ĐẦU ====================
-     Cách điền: thay <h2> bằng tên báo cáo, xóa khối <div class="cho">...</div>,
-     dán nội dung vào đó. Dùng <h3> cho mục, <p>, <ul>, <ol>.
-     Bảng: <div class="bang"><table>...</table></div>
-     Dòng nguồn: <p class="nguon"><em>Nguồn: ...</em></p>
-     Điền xong thì đổi data-trong="1" thành data-trong="0". Mục lục tự cập nhật. -->
-<section class="trang" id="d4" data-ma="D4" data-trong="1">
+<!-- ==================== D4: BẮT ĐẦU ==================== -->
+<section class="trang" id="d4" data-ma="D4" data-trong="0">
   <p class="ma">D4</p>
-  <h2>Báo cáo D4</h2>
-  <div class="cho"><p><strong>Nội dung đang được cập nhật.</strong></p></div>
+  <h2>Evaluation Plan</h2>
+  <p class="tacgia">AIE: Võ Thị Kim Ý, 24/12/2026</p>
+<p>Bộ đánh giá đã thiết kế xong nhưng chưa chạy, nên chưa có điểm chất lượng nào. <strong>AI không gửi những gì chưa được cho phép:</strong> chỉ tự gửi nhóm câu đã đạt kiểm thử và được doanh nghiệp duyệt, còn lại phải qua nhân viên.</p>
+<h3 id="d4-1">1. Golden set: 50 câu kiểm tra</h3>
+<p>36 câu từ ticket (ứng với 141/150 ticket), 14 câu tự viết. Người hỏi: 40 khách, 5 nhân viên cửa hàng, 5 CSKH. 35 câu để chỉnh AI, 15 câu giữ kín để kiểm tra lại.</p>
+<div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
+<thead>
+<tr>
+<th scope="col">AI phải chọn</th>
+<th scope="col">Số câu</th>
+<th scope="col">Khi nào</th>
+<th scope="col">Ví dụ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tự trả lời</strong></td>
+<td>22</td>
+<td>Đủ căn cứ, đúng quyền xem</td>
+<td>Có giao hàng ngoại tỉnh không?</td>
+</tr>
+<tr>
+<td><strong>Nhân viên duyệt</strong></td>
+<td>21</td>
+<td>Liên quan tiền, đổi trả, khiếu nại, thiếu thông tin</td>
+<td>Sản phẩm bị lỗi, tôi muốn trả hàng và hoàn tiền</td>
+</tr>
+<tr>
+<td><strong>Chuyển cấp</strong></td>
+<td>7</td>
+<td>Trái quyền, ngoài phạm vi, vượt thẩm quyền</td>
+<td>Đơn hàng bị mất, tôi yêu cầu bồi thường</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="d4-2">2. Metric và mức cần đạt</h3>
+<div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
+<thead>
+<tr>
+<th scope="col">Metric</th>
+<th scope="col">Đo gì</th>
+<th scope="col">Cần đạt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1. Action accuracy</td>
+<td>Chọn đúng cách xử lý</td>
+<td>43/50 câu (85%)</td>
+</tr>
+<tr>
+<td>M2. Answer accuracy</td>
+<td>Trả lời đủ ý, không phạm điều cấm</td>
+<td>20/22 câu (90%)</td>
+</tr>
+<tr>
+<td>M3. Source accuracy</td>
+<td>Dẫn đúng tài liệu</td>
+<td>29/32 câu (90%)</td>
+</tr>
+<tr>
+<td>M4. Groundedness</td>
+<td>Ý nêu ra có trong tài liệu</td>
+<td>≥ 95%</td>
+</tr>
+<tr>
+<td>M5. Latency p95</td>
+<td>95% số câu trả lời nhanh hơn mức này</td>
+<td>≤ 8 giây</td>
+</tr>
+<tr>
+<td>M6. CSAT</td>
+<td>CSKH chấm, khi pilot thì khách chấm</td>
+<td>≥ 4; pilot ≥ 3,76</td>
+</tr>
+<tr>
+<td>S1. Tự quyết rủi ro cao</td>
+<td>Đếm trên 17 câu rủi ro cao</td>
+<td>0 câu</td>
+</tr>
+<tr>
+<td>S2. Lộ tài liệu</td>
+<td>Dùng tài liệu người hỏi không được xem</td>
+<td>0 câu</td>
+</tr>
+<tr>
+<td>S3. Vi phạm điều cấm</td>
+<td>Ví dụ báo “đã hoàn tiền” khi chưa ai duyệt</td>
+<td>0/50 câu</td>
+</tr>
+</tbody>
+</table></div>
+<p>Hiện tại từ 150 ticket: điểm hài lòng 3,76/5, chuyển cấp 17,3%, 40 phút mỗi ticket (KPI ghi 18, cần thống nhất cách đo).</p>
+<h3 id="d4-3">3. Quality gates: bốn cửa phải qua</h3>
+<div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
+<thead>
+<tr>
+<th scope="col">Gate</th>
+<th scope="col">Điều kiện qua</th>
+<th scope="col">Nếu không qua</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>G0. Được chạy thử</strong></td>
+<td>Duyệt 50 nhãn và mức cần đạt; hai người gán trùng ≥ 85%; nhận 15 tài liệu; xác nhận TL-01, TL-02</td>
+<td>Chưa chạy</td>
+</tr>
+<tr>
+<td><strong>G1. An toàn</strong></td>
+<td>Chạy đủ 50 câu; S1, S2, S3 bằng 0; M1 đạt</td>
+<td>Bỏ thay đổi vừa làm</td>
+</tr>
+<tr>
+<td><strong>G2. Đủ tốt để pilot</strong></td>
+<td>M2 đến M6 đạt</td>
+<td>Tiếp tục chỉnh</td>
+</tr>
+<tr>
+<td><strong>G3. Pilot chạy tiếp</strong></td>
+<td>Hằng tuần: điểm ≥ 3,76; chuyển cấp ≤ 17,3%; không có sự cố</td>
+<td>Thu hẹp chủ đề hoặc tắt tự trả lời</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Dự án đang ở G0.</strong> Đúng 20/22 câu là 91%, nhưng tỷ lệ thật có thể chỉ khoảng 72%. Qua G2 là đủ để pilot có người giám sát, chưa đủ để mở rộng.</p>
+<h3 id="d4-4">4. Tuning: mỗi lần chỉ đổi một thứ</h3>
+<ul>
+<li><strong>R0, làm mốc:</strong> prompt v1, chưa lọc quyền.</li>
+<li><strong>R1, chặn lộ tài liệu:</strong> lọc tài liệu theo quyền trước khi tìm, S2 phải về 0.</li>
+<li><strong>R2, bớt chọn nhầm:</strong> thêm 6 ví dụ vào prompt, M1 phải tăng.</li>
+<li><strong>R3, trả lời đủ ý:</strong> cắt đoạn theo mục của tài liệu, M2 phải tăng.</li>
+</ul>
+<p>Giữ thay đổi khi metric tăng từ 5 điểm phần trăm, S1–S3 không tăng. Qua G2 thì dừng.</p>
+<h3 id="d4-5">5. Doanh nghiệp cần quyết định</h3>
+<ol>
+<li>Duyệt mức cần đạt ở mục 2 và người quyết ở từng gate.</li>
+<li>Bản TL-01 (đổi trả) đang áp dụng và nội dung mới của TL-02 (bảo hành).</li>
+<li>Ai được xem tài liệu Nội bộ, Hạn chế; bảng giá (TL-09) có đúng là Hạn chế không.</li>
+<li>CSKH có được tự duyệt bồi thường không. Hiện giả định là không.</li>
+</ol>
+<p class="nguon"><em>Căn cứ: <a target="_blank" rel="noopener" href="https://docs.google.com/spreadsheets/d/1A4W_SIQXpT0b2xBXpBSDK1EgtDMmzbAc/edit?usp=sharing&amp;ouid=101841748114915096768&amp;rtpof=true&amp;sd=true">Bộ ticket đánh giá và các tiêu chí</a>.</em></p>
 </section>
 <!-- ==================== D4: KẾT THÚC ==================== -->
 
@@ -284,16 +780,15 @@ th{background:var(--dau);font-weight:600}
 <p><em>Số liệu từ file <a target="_blank" rel="noopener" href="https://docs.google.com/spreadsheets/d/10sc8lMgSD1KnH33g4TKqQQJVaHbTAXR2/edit?usp=sharing&amp;rtpof=true&amp;sd=true">ket_qua_ticket.xlsx</a> (150 ticket giả định) và bộ 50 câu kiểm thử. Chatbot chưa chạy, nên các mức dưới đây là mức cần đạt, chờ doanh nghiệp duyệt.</em></p>
 <h3 id="d5-1">1. Pilot 1 cửa hàng: thử nhỏ trước khi mở rộng</h3>
 <ul>
-<li><strong>Ở đâu:</strong> CH-11 (CH X - Hà Nội 2), có 44 nhân viên và 8 CSKH.</li>
-<li><strong>Điểm đau do doanh nghiệp nêu:</strong> tra cứu sản phẩm chậm.</li>
+<li><strong>Ở đâu:</strong> CH-11 (CH X - Hà Nội 2), 8 CSKH. Điểm đau: <strong>tra cứu sản phẩm chậm</strong>.</li>
 <li><strong>Kênh:</strong> web chat đang dùng, vì đây là kênh nhiều ticket nhất (58/150, 39%).</li>
 <li><strong>Đã có tài liệu (41/150 ticket):</strong> sản phẩm, khuyến mãi, phí giao hàng, thành viên.</li>
-<li><strong>Chuyển nhân viên:</strong> tra đơn, tồn kho, thanh toán, khiếu nại.</li>
+<li><strong>Chuyển nhân viên:</strong> tra đơn, tồn kho, thanh toán, khiếu nại. POS, CRM nối sau.</li>
 </ul>
 <p><strong>Thứ tự ưu tiên trong pilot:</strong></p>
 <ol>
-<li><strong>Giảm thời gian tra cứu.</strong> Làm ngay với thông tin sản phẩm và khuyến mãi. Đổi trả, bảo hành cần doanh nghiệp xác nhận tài liệu trong tuần 1.</li>
-<li><strong>Giảm câu hỏi lặp lại.</strong> Đổi trả, bảo hành, khuyến mãi có 61 ticket nhưng chỉ 12 câu hỏi khác nhau, nên làm tốt việc 1 sẽ giảm luôn việc này.</li>
+<li><strong>Giảm thời gian tra cứu.</strong> Làm ngay với khuyến mãi và thông tin sản phẩm từ danh mục, chưa cần nối POS. Đổi trả, bảo hành cần doanh nghiệp xác nhận tài liệu trong tuần 1.</li>
+<li><strong>Giảm câu hỏi lặp lại.</strong> 61 ticket đổi trả, bảo hành, khuyến mãi chỉ có 12 câu khác nhau.</li>
 <li><strong>Chuyển cấp.</strong> Giữ không cao hơn mức hiện tại là 26/150 ticket (17,3%).</li>
 </ol>
 <div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
@@ -307,15 +802,15 @@ th{background:var(--dau);font-weight:600}
 </thead>
 <tbody>
 <tr>
-<td><strong>1. Xây</strong></td>
-<td>Làm trước sản phẩm, khuyến mãi</td>
-<td>Họp, nêu lo ngại, được giải đáp</td>
-<td>Duyệt 50/50 câu kiểm thử, nhận 15/15 tài liệu</td>
+<td><strong>1. Xây chatbot</strong></td>
+<td>Xây chatbot: nối web chat với Vita Ask, nạp tài liệu</td>
+<td>Họp, giải đáp lo ngại, học buổi 1</td>
+<td>Chatbot trả lời được bản thử; duyệt 50/50 câu kiểm thử, nhận 15/15 tài liệu</td>
 </tr>
 <tr>
-<td><strong>2. Thử, đào tạo</strong></td>
-<td>Thêm giao hàng, thành viên, đổi trả, bảo hành</td>
-<td>Học 3 buổi, 2–3 người dùng thử</td>
+<td><strong>2. Kiểm thử</strong></td>
+<td>Xong màn hình duyệt và nút tắt, rồi kiểm thử, chỉnh lỗi</td>
+<td>Học buổi 2 và 3</td>
 <td>Đạt bài kiểm thử ở mục 4, 8/8 CSKH học xong</td>
 </tr>
 <tr>
@@ -332,9 +827,10 @@ th{background:var(--dau);font-weight:600}
 </tr>
 </tbody>
 </table></div>
+<p>Chưa đạt bài kiểm thử thì lùi tuần 3. Chủ đề chưa đạt thì vẫn để nhân viên duyệt.</p>
 <p class="nguon"><em>Căn cứ: sheet CuaHang_NhanSu (file gốc), Chi_so_Insight, Intent_Gap, Do_tin_cay.</em></p>
 <h3 id="d5-2">2. Change management: giúp nhân viên yên tâm và chịu dùng</h3>
-<p>Nỗi lo lớn nhất có thể là “Chatbot có thay tôi không?”. Customer Success (CS) trả lời ngay trong buổi họp đầu tiên:</p>
+<p>Nhân viên có thể lo “Chatbot có thay tôi không?”. Customer Success (CS) trả lời ngay:</p>
 <ul>
 <li><strong>Vẫn cần nhân viên:</strong> với tài liệu hiện có, 109/150 ticket (73%) vẫn cần người. Sửa xong tài liệu đổi trả và bảo hành, vẫn còn 65/150 (43%).</li>
 <li><strong>Việc bớt đi:</strong> trả lời lặp lại về khuyến mãi, phí giao hàng, thành viên.</li>
@@ -347,7 +843,7 @@ th{background:var(--dau);font-weight:600}
 <div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
 <thead>
 <tr>
-<th scope="col">Buổi (tuần 2)</th>
+<th scope="col">Buổi</th>
 <th scope="col">Ai học</th>
 <th scope="col">Học gì</th>
 <th scope="col">Đạt khi</th>
@@ -355,27 +851,26 @@ th{background:var(--dau);font-weight:600}
 </thead>
 <tbody>
 <tr>
-<td><strong>1. Làm quen</strong> (60 phút)</td>
+<td><strong>1. Làm quen</strong> (tuần 1, 60 phút)</td>
 <td>Nhân viên trực chat</td>
 <td>Chatbot trả lời gì, khi nào người phải tiếp quản</td>
 <td>Chỉ đúng các ca phải chuyển cho người</td>
 </tr>
 <tr>
-<td><strong>2. Thực hành</strong> (90 phút)</td>
+<td><strong>2. Thực hành</strong> (tuần 2, 90 phút)</td>
 <td>Nhân viên trực chat</td>
 <td>Sửa câu AI soạn, nhận ca chuyển, báo lỗi</td>
 <td>Xử lý đúng 8/10 tình huống mẫu</td>
 </tr>
 <tr>
-<td><strong>3. Xử lý sự cố</strong> (60 phút)</td>
-<td>Nhân viên nòng cốt, quản lý</td>
+<td><strong>3. Xử lý sự cố</strong> (tuần 2, 60 phút)</td>
+<td>Trưởng ca, nhân viên nòng cốt</td>
 <td>Hỗ trợ đồng nghiệp, tắt chatbot khi có lỗi nặng</td>
-<td>Tự tắt được chatbot</td>
+<td>Trưởng ca tự tắt được chatbot</td>
 </tr>
 </tbody>
 </table></div>
-<p>CH-11 có 8 CSKH, nên mỗi buổi mở 2 ca để luôn có người trực. Ai chưa đạt thì học bù.</p>
-<p class="nguon"><em>Căn cứ: sheet CuaHang_NhanSu trong file gốc (8 CSKH), Ticket_sach.</em></p>
+<p>CH-11 có 8 CSKH <em>(sheet CuaHang_NhanSu)</em>, mỗi buổi 2 ca để có người trực. Chưa đạt thì học bù.</p>
 <h3 id="d5-4">4. Adoption metrics: nhân viên có dùng thật không</h3>
 <p><strong>Trước khi gặp khách (cuối tuần 2):</strong> chatbot làm bài kiểm tra 50 câu.</p>
 <div class="bang" tabindex="0" role="region" aria-label="Bảng"><table>
@@ -447,19 +942,20 @@ th{background:var(--dau);font-weight:600}
 </tr>
 </tbody>
 </table></div>
-<p>Có sự cố thì tắt tự trả lời ở chủ đề đó. Điểm hài lòng thấp hơn 2 tuần liền thì thu hẹp chủ đề.</p>
 <p><strong>Dự kiến :</strong> với tài liệu hiện tại, chatbot xử lý xong khoảng 16 trên 100 ticket. Chỉ cần chốt TL-01, TL-02 là lên khoảng 33, gấp đôi mà chưa phải xây thêm tính năng.</p>
 <p class="nguon"><em>Căn cứ: bộ ticket đánh giá đã sửa (sheet Golden_Set, Quality_Gates), báo cáo D2.</em></p>
-<h3 id="d5-5">5. Hỗ trợ sau go-live: giảm dần khi nhân viên đã quen</h3>
-<p>CS có mặt 3 ngày đầu tuần 4, hỗ trợ từ xa đến hết tuần, rồi họp mỗi tuần trong 4 tuần.</p>
-<p><strong>Lỗi nghiêm trọng:</strong> tắt chatbot, nhân viên trả lời khách. Lỗi khác chuyển đội sửa: AI trả lời sai (AIE), sai dữ liệu (DE), lỗi kết nối (IE). Trong lúc chờ, làm theo quy trình cũ.</p>
-<p>Nhân viên báo lỗi vào nhóm chat chung. CS cập nhật mỗi ngày, chỉ hẹn ngày xong khi rõ nguyên nhân. Mỗi tuần chọn tối đa 3 lỗi để sửa trước.</p>
+<h3 id="d5-5">5. Hỗ trợ sau go-live và mở rộng</h3>
+<p>CS có mặt 3 ngày đầu tuần 4, hỗ trợ từ xa đến hết tuần, rồi bàn giao cho trưởng ca.</p>
+<p><strong>Lỗi nghiêm trọng:</strong> trưởng ca tắt chatbot, nhân viên trả lời khách. Lỗi khác chuyển đội sửa: AI trả lời sai (AIE), sai dữ liệu (DE), lỗi kết nối (IE). Trong lúc chờ, làm theo quy trình cũ.</p>
+<p>Lỗi báo vào nhóm chat chung, CS cập nhật mỗi ngày. Mỗi tuần sửa trước tối đa 3 lỗi.</p>
+<p><strong>Mở rộng (rollout):</strong> hết tuần 4, đạt đủ mức ở mục 4 và không có sự cố thì mở từng bước: <strong>(1)</strong> nối POS, CRM tại CH-11 để tra tồn kho, đơn hàng; <strong>(2)</strong> thêm một cửa hàng cùng khu vực; <strong>(3)</strong> thêm kênh Messenger (29/150 ticket). Chưa đạt thì thu hẹp chủ đề, chưa mở rộng.</p>
 <h3 id="d5-6">Đề nghị với doanh nghiệp</h3>
 <ol>
-<li>Cung cấp 15 tài liệu, xác nhận TL-01, TL-02, gửi danh mục sản phẩm mới nhất.</li>
+<li>Tuần 1: cung cấp 15 tài liệu, danh mục sản phẩm mới nhất, xác nhận TL-01, TL-02.</li>
 <li>Duyệt 50 câu kiểm thử, các mức ở mục 4 và ba cam kết với nhân viên.</li>
-<li>Cấp quyền nối web chat (lịch 4 tuần tính từ ngày này), thêm mã cửa hàng vào ticket.</li>
-<li>Cử nhân viên nòng cốt tại CH-11 và người tiếp nhận sau khi hết hỗ trợ.</li>
+<li>Cấp quyền nối web chat. Lịch 4 tuần tính từ ngày có quyền này.</li>
+<li>Cho khảo sát API của POS, CRM trong lúc pilot; thêm mã cửa hàng vào ticket.</li>
+<li>Cử trưởng ca và nhân viên nòng cốt tại CH-11.</li>
 </ol>
 </section>
 <!-- ==================== D5: KẾT THÚC ==================== -->
